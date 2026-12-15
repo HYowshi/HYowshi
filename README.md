@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1000&color=FF9100&center=true&vCenter=true&width=720&lines=Backend+Engineer+%C2%B7+Full-Stack+%26+Flutter+Builder;C%23+%2F+.NET+%C2%B7+C%2B%2B+%C2%B7+Dart+%2F+Flutter+%C2%B7+TypeScript+%C2%B7+Python;Designer+%26+Content+Creator+%C2%B7+ARC+AI-Robotics+Club;Optimization+is+not+just+a+task%2C+it's+a+mindset." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1000&color=FF9100&center=true&vCenter=true&width=720&lines=Software+Developer+%C2%B7+Backend%2C+Flutter+%26+Game+Dev;C%23+%2F+.NET+%C2%B7+C%2B%2B+%C2%B7+Flutter+%2F+Dart+%C2%B7+Python+%C2%B7+TS;Oracle+%2F+SQL+%2F+Supabase+%C2%B7+Unity+%26+Godot;ARC+AI-Robotics+Club+%C2%B7+DNTU+R%26D+Group" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -29,14 +29,14 @@
 
 <img align="right" width="230" src="assets/avatar.png" alt="Harashi Yowshi Avatar" />
 
-**EN —** I'm **Yowshi (Harashi Yowshi)**, a developer from Vietnam combining **high-performance backend engineering** with **clean UI/UX design**. I build cross-platform Flutter apps, scalable APIs, developer tools, and interactive experiences.
+**EN —** I'm **Yowshi**, a software developer in Vietnam. I build backend APIs (`C#/.NET`, `Python`, `Oracle/SQL`), cross-platform `Flutter` apps, web tools, and games with `Unity` & `Godot`.
 
-**VI —** Mình là **Yowshi**, lập trình viên kết hợp giữa **tư duy hệ thống Backend hiệu năng cao** và **thẩm mỹ UI/UX của Designer**. Tập trung xây dựng ứng dụng đa nền tảng, hệ thống API ổn định và trải nghiệm sản phẩm chỉn chu.
+**VI —** Mình là **Yowshi**, lập trình viên tại Việt Nam. Mình làm backend API (`C#/.NET`, `Python`, `Oracle/SQL`), ứng dụng đa nền tảng bằng `Flutter`, công cụ web và game với `Unity` / `Godot`.
 
-- ⚙️ **Core Engineering / Chuyên môn:** `C# / .NET`, `C++`, `Python`, `Dart / Flutter`, `TypeScript / JavaScript`
-- 🤖 **Community / Cộng đồng:** Core builder tại **[ARC · CLB AI-Robotics](https://hyowshi.github.io/ARC-Downloads/)** & **[DNTU R&D Group](https://github.com/DNTU-R-D-Group)**
-- 🎮 **Creative & Game Dev:** `Unity`, `Godot` Gameplay Systems, UI/UX Design & Content Creation
-- 🔥 **Mindset:** *"Optimization is not just a task, it's a mindset."*
+- ⚙️ **Backend & Data:** `C# / .NET`, `C++`, `Python`, `Oracle`, `PostgreSQL / SQL`, `Supabase`
+- 📱 **Apps & Web:** `Flutter / Dart`, `TypeScript / JavaScript`, `Docker`, `Vercel`
+- 🎮 **Game & UI:** `Unity`, `Godot`, `OpenGL`, `Figma`
+- 🤖 **Community / Cộng đồng:** **[ARC · CLB AI-Robotics](https://hyowshi.github.io/ARC-Downloads/)** & **[DNTU R&D Group](https://github.com/DNTU-R-D-Group)**
 
 <br clear="right" />
 
